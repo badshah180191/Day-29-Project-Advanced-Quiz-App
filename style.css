@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.quiz-box {
+    background: #fff;
+    padding: 20px;
+    width: 300px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.options {
+    margin-top: 15px;
+}
+
+.option {
+    display: block;
+    width: 100%;
+    margin: 8px 0;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.option.correct {
+    background: #4CAF50;
+    color: white;
+}
+
+.option.wrong {
+    background: #f44336;
+    color: white;
+}
+
+#nextBtn {
+    margin-top: 15px;
+    padding: 8px 15px;
+    cursor: pointer;
+}
